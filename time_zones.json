@@ -1,0 +1,33 @@
+{
+  "Uzbekistan": {
+    "utc": "UTC+05:00",
+    "regions": [
+      "Tashkent",
+      "Samarkand",
+      "Bukhara",
+      "Andijan",
+      "Namangan",
+      "Fergana"
+    ]
+  },
+
+  "Iraq": {
+    "utc": "UTC+03:00",
+    "regions": [
+      "Baghdad",
+      "Basra",
+      "Mosul",
+      "Karbala"
+    ]
+  },
+
+  "Japan": {
+    "utc": "UTC+09:00",
+    "regions": [
+      "Tokyo",
+      "Osaka",
+      "Kyoto",
+      "Hokkaido"
+    ]
+  }
+}
